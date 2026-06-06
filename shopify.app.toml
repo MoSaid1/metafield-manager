@@ -1,8 +1,7 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
 client_id = "71c1a37ab7142674180228ba3bd9d7bd"
-application_url = "https://example.com"
-embedded = true
+application_url = "https://metafield-manager-production-07f5.up.railway.app"embedded = true
 name = "metafield-manager-mosaid"
 
 [access_scopes]
@@ -53,7 +52,7 @@ api_version = "2026-07"
   topics = [ "app/scopes_update" ]
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://metafield-manager-production-07f5.up.railway.app/auth/callback" ]
 
 [build]
 include_config_on_deploy = true
